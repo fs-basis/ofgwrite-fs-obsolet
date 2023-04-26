@@ -63,6 +63,10 @@ fi
 echo "Calling ofgwrite $@ $workdir"
 ofgwrite $@ $workdir
 
+#while pidof ofgwrite; do
+#	sleep 5
+#done
+
 #cd /tmp
 #echo "Unmounting /newroot"
 #umount /newroot
